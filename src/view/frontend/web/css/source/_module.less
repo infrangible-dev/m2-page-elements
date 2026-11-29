@@ -14,6 +14,14 @@
                 display: none;
             }
         }
+
+        //  the height that the minicart sets for its list does not fit the shorter products, so the list has the height
+        //  of its products and scrolls only if they are higher than most of the window
+        .minicart-items-wrapper {
+            height: auto !important;
+            max-height: 60vh;
+            overflow-y: auto;
+        }
     }
 }
 

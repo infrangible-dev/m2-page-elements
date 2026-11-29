@@ -1,5 +1,13 @@
 # Changelog
 
+## 2.1.2
+
+### Fixed
+
+- With "Hide Minicart Quantity", the list of products in the minicart showed a scrollbar for a single product: the
+  height the minicart sets for its list did not fit the shorter products. The list now has the height of its products
+  and scrolls only if they are higher than 60% of the window.
+
 ## 2.1.1
 
 ### Fixed

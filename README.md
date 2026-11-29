@@ -30,7 +30,7 @@ The settings act on the elements of Magento's layout by their names, for example
 - The body of every page has the code of the theme as class, for example `Magento/luma`.
 - With "Hide Minicart Quantity", the body has the class `page-elements-hide-minicart-qty`, and the styles of the module
   hide `.details-qty` and `.action.edit` of `.minicart-items`, because the browser renders the products of the
-  minicart.
+  minicart; the list of products then has the height of its products (at most 60% of the window).
 - Product lists render the blocks of the containers `category.products.list.product.price` and
   `category.products.list.product.details` in front of the price and the details of every product, with the product
   set on each block.
