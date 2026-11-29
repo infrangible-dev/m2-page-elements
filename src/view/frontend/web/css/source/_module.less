@@ -4,6 +4,19 @@
  * @license     http://www.opensource.org/licenses/mit-license.php MIT
  */
 
+& when (@media-common = true) {
+    //  the quantity (with its update button) and the edit link of the products in the minicart, which the browser
+    //  renders; the plugin of the result page adds the class if the setting header/hide_minicart_qty is switched on
+    .page-elements-hide-minicart-qty {
+        .minicart-items {
+            .details-qty,
+            .product.actions .action.edit {
+                display: none;
+            }
+        }
+    }
+}
+
 .media-width(@extremum, @break) when (@extremum = 'min') and (@break = @screen__m) {
     .page-layout-2columns-left {
         .page-wrapper {

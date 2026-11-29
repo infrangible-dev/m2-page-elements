@@ -61,6 +61,15 @@
                     <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
                     <depends>
                         <field id="hide_header">0</field>
+                <field id="hide_minicart_qty" translate="label" type="select" sortOrder="80" showInDefault="1" showInWebsite="1" showInStore="1">
+                    <label>Hide Minicart Quantity</label>
+                    <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
+                    <depends>
+                        <field id="hide_header">0</field>
+                        <field id="replace_header">0</field>
+                        <field id="hide_minicart">0</field>
+                    </depends>
+                </field>
                         <field id="replace_header">0</field>
                     </depends>
                 </field>

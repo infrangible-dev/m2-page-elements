@@ -1,5 +1,13 @@
 # Changelog
 
+## 2.1.0
+
+### Added
+
+- "Hide Minicart Quantity" in the settings of the header hides the quantity field (with its update button) and the edit
+  link of the products in the minicart, for example in a shop of unique items. The body of the pages gets the class
+  `page-elements-hide-minicart-qty`, and the styles of the module hide these elements, which the browser renders.
+
 ## 2.0.0
 
 ### Breaking changes

@@ -10,7 +10,8 @@ Stores > Configuration > Infrangible Solutions > Page Elements, per website and 
 default.
 
 - **Header:** hide the header or replace it with a CMS block; hide the panel with the welcome message and the account
-  links, the logo, the search field or the minicart.
+  links, the logo, the search field or the minicart, or only the quantity field and the edit link of the products in
+  the minicart (for example in a shop of unique items).
 - **Navigation:** hide the main navigation or replace it with a CMS block.
 - **Footer:** hide the footer or replace it with a CMS block; hide the footer links or the store switcher.
 - **Copyright:** hide the copyright line or replace it with a CMS block.
@@ -27,6 +28,9 @@ The settings act on the elements of Magento's layout by their names, for example
 ## For themes and modules
 
 - The body of every page has the code of the theme as class, for example `Magento/luma`.
+- With "Hide Minicart Quantity", the body has the class `page-elements-hide-minicart-qty`, and the styles of the module
+  hide `.details-qty` and `.action.edit` of `.minicart-items`, because the browser renders the products of the
+  minicart.
 - Product lists render the blocks of the containers `category.products.list.product.price` and
   `category.products.list.product.details` in front of the price and the details of every product, with the product
   set on each block.
