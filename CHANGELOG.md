@@ -1,5 +1,13 @@
 # Changelog
 
+## 2.1.1
+
+### Fixed
+
+- The setting "Hide Minicart Quantity" of 2.1.0 was inside the dependencies of "Hide Minicart" in
+  `etc/adminhtml/system.xml`, which made the file invalid: Magento's console and the configuration in the admin
+  stopped with an error. Do not use 2.1.0.
+
 ## 2.1.0
 
 ### Added
