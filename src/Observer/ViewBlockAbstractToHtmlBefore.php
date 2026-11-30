@@ -81,7 +81,7 @@ class ViewBlockAbstractToHtmlBefore implements ObserverInterface
             return;
         }
 
-        foreach (self::BLOCKS[ $block->getNameInLayout() ] ?? [] as [$setting, $handle, $className]) {
+        foreach (self::BLOCKS[ (string)$block->getNameInLayout() ] ?? [] as [$setting, $handle, $className]) {
             if ($block instanceof $className && $this->helper->isEnabled($setting) &&
                 ($handle === null || $this->hasHandle($block, $handle))) {
 

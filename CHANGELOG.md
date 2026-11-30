@@ -1,5 +1,13 @@
 # Changelog
 
+## 2.1.3
+
+### Fixed
+
+- Blocks without a name in the layout (for example the price renderers of the product list) broke the page in PHP 8.5
+  production mode: the null name was used as an array key, which PHP 8.5 reports as deprecated and Magento turns into
+  an exception. The category pages showed no products.
+
 ## 2.1.2
 
 ### Fixed
