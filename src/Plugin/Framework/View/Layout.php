@@ -32,7 +32,8 @@ class Layout
 
     /** The blocks that can be hidden: by name in the layout, the setting that hides them. */
     private const HIDDEN_BLOCKS = [
-        'footer_links' => 'footer/hide_links'
+        'footer_links'    => 'footer/hide_links',
+        'header.customer' => 'header/hide_panel'
     ];
 
     /** The containers that can be replaced: by name in the layout, the setting and the setting of the CMS block. */
@@ -44,7 +45,9 @@ class Layout
     /** The blocks that can be replaced: by name in the layout, the setting and the setting of the CMS block. */
     private const REPLACED_BLOCKS = [
         'navigation.sections' => ['navigation/replace_navigation', 'navigation/replace_navigation_block'],
-        'copyright'           => ['copyright/replace_copyright', 'copyright/replace_copyright_block']
+        'topmenu_generic'     => ['navigation/replace_navigation', 'navigation/replace_navigation_block'],
+        'copyright'           => ['copyright/replace_copyright', 'copyright/replace_copyright_block'],
+        'footer-copyright'    => ['copyright/replace_copyright', 'copyright/replace_copyright_block']
     ];
 
     /** The reCAPTCHA of the newsletter form, which is not needed if the newsletter is switched off. */

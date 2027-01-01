@@ -9,4 +9,7 @@
     <event name="view_block_abstract_to_html_before">
         <observer name="infrangible_pageelements" instance="Infrangible\PageElements\Observer\ViewBlockAbstractToHtmlBefore"/>
     </event>
+    <event name="hyva_config_generate_before">
+        <observer name="infrangible_pageelements" instance="Infrangible\PageElements\Observer\HyvaConfigGenerateBefore"/>
+    </event>
 </config>

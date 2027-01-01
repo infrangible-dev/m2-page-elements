@@ -116,6 +116,28 @@ class ViewBlockAbstractToHtmlBeforeTest extends TestCase
     }
 
     /**
+     * The settings hide the elements of Hyvä themes, too.
+     *
+     * @return void
+     */
+    public function testHidesBlocksOfHyva(): void
+    {
+        $observer = $this->createObserver(['header/hide_search', 'footer/hide_links']);
+
+        $search = $this->createBlock('header-search');
+        $links = $this->createBlock('footer-static-links');
+        $minicart = $this->createBlock('cart-drawer');
+
+        foreach ([$search, $links, $minicart] as $block) {
+            $this->execute($observer, $block);
+        }
+
+        $this->assertSame('', $search->getTemplate());
+        $this->assertSame('', $links->getTemplate());
+        $this->assertSame('template.phtml', $minicart->getTemplate());
+    }
+
+    /**
      * The page title settings of categories, the search and products only hide the title on their pages.
      *
      * @return void

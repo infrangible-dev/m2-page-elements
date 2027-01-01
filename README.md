@@ -36,6 +36,17 @@ The settings act on the elements of Magento's layout by their names, for example
   set on each block.
 - Product pages of simple products have the container `product.info.overview.extra` after the short description.
 
+## Hyvä
+
+Hyvä themes are supported without another module: the settings apply to the elements of Hyvä, too.
+
+The styles are part of the styles of the theme, which have to be generated again after the installation:
+
+```bash
+bin/magento hyva:config:generate
+cd app/design/frontend/<Vendor>/<theme>/web/tailwind && npm run build
+```
+
 ## Requirements
 
 - Magento Open Source or Adobe Commerce 2.4.6 or newer

@@ -25,6 +25,15 @@ class Page
     /** The class of the body if the quantity and the edit link of the products in the minicart are hidden. */
     public const BODY_CLASS_HIDE_MINICART_QTY = 'page-elements-hide-minicart-qty';
 
+    /** The classes of the body for settings that the styles of the module apply: by setting. */
+    private const BODY_CLASSES = [
+        'header/hide_minicart_qty' => self::BODY_CLASS_HIDE_MINICART_QTY,
+        'header/hide_minicart'     => 'page-elements-hide-minicart',
+        'header/hide_search'       => 'page-elements-hide-search',
+        'product/hide_compare'     => 'page-elements-hide-compare',
+        'product/hide_sku'         => 'page-elements-hide-sku'
+    ];
+
     /**
      * @param DesignInterface $design
      * @param Data $helper
@@ -48,8 +57,10 @@ class Page
 
         $pageConfig->addBodyClass($this->design->getDesignTheme()->getCode());
 
-        if ($this->helper->isEnabled('header/hide_minicart_qty')) {
-            $pageConfig->addBodyClass(self::BODY_CLASS_HIDE_MINICART_QTY);
+        foreach (self::BODY_CLASSES as $setting => $bodyClass) {
+            if ($this->helper->isEnabled($setting)) {
+                $pageConfig->addBodyClass($bodyClass);
+            }
         }
 
         return [$response];

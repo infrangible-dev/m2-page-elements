@@ -1,0 +1,37 @@
+/**
+ * @author      Andreas Knollmann
+ * @copyright   Copyright (c) 2014-2026 Softwareentwicklung Andreas Knollmann
+ * @license     http://www.opensource.org/licenses/mit-license.php MIT
+ */
+
+/* elements within the templates of Hyvä that the settings hide */
+.page-elements-hide-search #menu-search-icon,
+.page-elements-hide-minicart #menu-cart-icon,
+.page-elements-hide-compare #compare-link,
+.page-elements-hide-compare [data-addto="compare"],
+.page-elements-hide-compare [x-data^="initCompareOnProductList"],
+.page-elements-hide-sku #product-details .attribute-sku {
+    display: none;
+}
+
+/* the quantity and the edit link of the products in the minicart, which the browser renders */
+.page-elements-hide-minicart-qty {
+    & a[\:href="item.configure_url"] {
+        display: none;
+    }
+
+    & :has(> [x-text="item.qty"]),
+    & :has(> [x-html="item.qty"]) {
+        font-size: 0;
+    }
+
+    & [x-text="item.qty"] ~ [x-text="item.product_name"],
+    & [x-html="item.qty"] ~ [x-html="item.product_name"] {
+        font-size: 1rem;
+    }
+}
+
+/* the content on the whole width if the sidebar is hidden */
+.page-layout-2columns-left .columns > .column.main:only-child {
+    grid-column: 1 / -1;
+}

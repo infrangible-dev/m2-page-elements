@@ -56,7 +56,22 @@ class ViewBlockAbstractToHtmlBefore implements ObserverInterface
         'product.info.bundle'                 => [['product/hide_stock', null, Template::class]],
         'product.info.virtual'                => [['product/hide_stock', null, Template::class]],
         'product.info.downloadable'           => [['product/hide_stock', null, Template::class]],
-        'checkout.cart.crosssell'             => [['cart/hide_crosssell', null, Template::class]]
+        'checkout.cart.crosssell'             => [['cart/hide_crosssell', null, Template::class]],
+        // the names of the elements in Hyvä themes
+        'header-search'                       => [['header/hide_search', null, Template::class]],
+        'cart-drawer'                         => [['header/hide_minicart', null, Template::class]],
+        'topmenu_generic'                     => [['navigation/hide_navigation', null, Template::class]],
+        'footer-static-links'                 => [['footer/hide_links', null, Template::class]],
+        'store-switcher'                      => [['footer/hide_store_switcher', null, Template::class]],
+        'store-language-switcher'             => [['footer/hide_store_switcher', null, Template::class]],
+        'footer-copyright'                    => [['copyright/hide_copyright', null, Template::class]],
+        'header-compare'                      => [['product/hide_compare', null, Template::class]],
+        'product.info.addtocompare'           => [['product/hide_compare', null, Template::class]],
+        'related'                             => [['product/hide_related', null, Template::class]],
+        'upsell'                              => [['product/hide_upsell', null, Template::class]],
+        'product.info.title'                  => [['product/hide_page_title', null, Template::class]],
+        'product.info.stockstatus'            => [['product/hide_stock', null, Template::class]],
+        'crosssell'                           => [['cart/hide_crosssell', null, Template::class]]
     ];
 
     /**

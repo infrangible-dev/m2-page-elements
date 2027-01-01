@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.2.0
+
+### Added
+
+- The settings also apply to the elements of Hyvä themes, which have other names there.
+
 ## 2.1.3
 
 ### Fixed

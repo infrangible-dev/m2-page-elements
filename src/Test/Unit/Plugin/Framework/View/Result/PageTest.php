@@ -84,5 +84,9 @@ class PageTest extends TestCase
             ['Magento/luma', Page::BODY_CLASS_HIDE_MINICART_QTY],
             $this->bodyClasses(['header/hide_minicart_qty'])
         );
+        $this->assertSame(
+            ['Magento/luma', 'page-elements-hide-minicart', 'page-elements-hide-search'],
+            $this->bodyClasses(['header/hide_search', 'header/hide_minicart'])
+        );
     }
 }
